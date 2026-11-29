@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#161412">
-<title>В каком состоянии я сейчас живу? — тест Ирины Дудкиной</title>
+<title>Ты живёшь или справляешься с жизнью? — тест Ирины Дудкиной</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -104,25 +104,35 @@ body{margin:0}
 
 .irina-quiz a.secondary{font:500 16px Manrope,system-ui,Arial,sans-serif;padding:16px 36px;border-radius:50px;border:1px solid var(--gold);color:var(--gold);background:transparent;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:8px;max-width:100%}
 .irina-quiz a.secondary:hover{background:rgba(212,175,55,.14)}
+
+.irina-quiz .result-offers .review-action{margin:0;justify-content:center}
+.irina-quiz .masterclass{border-top:1px solid var(--line);margin-top:30px;padding-top:30px}
+.irina-quiz .masterclass .kicker{margin-bottom:14px}
+.irina-quiz .masterclass h3{font-size:clamp(25px,4vw,37px);line-height:1.2;margin-bottom:22px}
+.irina-quiz .mk-benefits{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:14px}
+.irina-quiz .mk-benefits li{display:grid;grid-template-columns:22px 1fr;gap:9px;align-items:start}
+.irina-quiz .mk-free{color:var(--gold);font-weight:500}
+.irina-quiz .result-offers a.primary{text-align:center;max-width:100%;line-height:1.35}
+@media(max-width:620px){.irina-quiz .result-offers a.primary{width:100%;padding:14px 15px}.irina-quiz .masterclass{margin-top:24px;padding-top:24px}}
 </style>
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Ирина Дудкина">
 <meta property="og:url" content="https://kayf.irina-psiholog.ru/test/">
-<meta property="og:title" content="Тест Ирины Дудкиной — В каком состоянии я сейчас живу?">
-<meta property="og:description" content="Пройди короткий тест, узнай своё текущее состояние и получи свой Код Равновесия по дате рождения.">
-<meta property="og:image" content="https://kayf.irina-psiholog.ru/assets/og-test.jpg">
-<meta property="og:image:secure_url" content="https://kayf.irina-psiholog.ru/assets/og-test.jpg">
+<meta property="og:title" content="Ты живёшь или справляешься с жизнью? — тест Ирины Дудкиной">
+<meta property="og:description" content="Пройди бесплатный трёхминутный тест, узнай, в каком состоянии ты входишь в 2027 год, и получи персональный КОД Равновесия.">
+<meta property="og:image" content="https://kayf.irina-psiholog.ru/assets/og-test-v2.jpg">
+<meta property="og:image:secure_url" content="https://kayf.irina-psiholog.ru/assets/og-test-v2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Обложка теста «В каком состоянии я сейчас живу?»">
-<meta name="description" content="Пройди короткий тест, узнай своё текущее состояние и получи свой Код Равновесия по дате рождения.">
+<meta property="og:image:alt" content="Обложка теста «Ты живёшь или справляешься с жизнью?»">
+<meta name="description" content="Пройди бесплатный трёхминутный тест, узнай, в каком состоянии ты входишь в 2027 год, и получи персональный КОД Равновесия.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Тест Ирины Дудкиной — В каком состоянии я сейчас живу?">
-<meta name="twitter:description" content="Пройди короткий тест, узнай своё текущее состояние и получи свой Код Равновесия по дате рождения.">
-<meta name="twitter:image" content="https://kayf.irina-psiholog.ru/assets/og-test.jpg">
+<meta name="twitter:title" content="Ты живёшь или справляешься с жизнью? — тест Ирины Дудкиной">
+<meta name="twitter:description" content="Пройди бесплатный трёхминутный тест, узнай, в каком состоянии ты входишь в 2027 год, и получи персональный КОД Равновесия.">
+<meta name="twitter:image" content="https://kayf.irina-psiholog.ru/assets/og-test-v2.jpg">
 <link rel="icon" href="../assets/favicon.ico" sizes="any">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/favicon.png">
@@ -133,9 +143,9 @@ body{margin:0}
 <header><div class="wrap">
 <div class="brand"><span class="mark">И</span> ИРИНА ДУДКИНА <span style="opacity:.65">/</span> СОСТОЯНИЕ — ФУНДАМЕНТ</div>
 <div class="qhero"><div class="kicker">Твой предновогодний подарок</div>
-<h1>В каком состоянии<br>я сейчас живу?</h1>
-<p>Весь год была сильной, ответственной, нужной всем… А как насчёт тебя самой?</p>
-<p>Ответь на 8 вопросов, узнай свою <b>текущую точку</b> и получи <b>личный числовой КОД Равновесия</b> по дате рождения.</p>
+<h1>Ты живёшь или справляешься с жизнью?</h1>
+<p>Пройди бесплатный трёхминутный тест и узнай, в каком состоянии ты входишь в 2027 год, что забирает твои силы и на что стоит обратить внимание, чтобы в твоей жизни стало больше удовольствия.</p>
+<p>8 вопросов + персональный КОД Равновесия по дате рождения.</p>
 <div class="chips"><span>3 минуты</span><span>Бесплатно</span><span>Твоё состояние + КОД</span></div>
 </div></div></header>
 <div class="wrap quiz-main"><div class="sheet" id="testCard">
@@ -149,7 +159,7 @@ body{margin:0}
 <div style="height:25px"></div>
 <p class="tiny" style="max-width:790px;margin:auto">Результат о состоянии основан на твоих ответах и служит подсказкой для самонаблюдения, а не диагнозом. Числа по дате рождения относятся к символической нумерологической системе. Твои ответы и дата рождения обрабатываются только в этом браузере, автоматически никому не отправляются.</p>
 </div>
-<footer><div class="wrap">Ирина Дудкина · <a href="https://t.me/IrinaDudkina" rel="noopener" target="_blank">Связаться в Telegram</a> · Интенсив «НОВАЯ Я. КАЙФУЮ!» 15–17 декабря 2026</div></footer>
+<footer><div class="wrap">Ирина Дудкина · <a href="https://t.me/IrinaDudkina" rel="noopener" target="_blank">Связаться в Telegram</a></div></footer>
 </div>
 </div>
 <script>(function(){
@@ -246,11 +256,11 @@ function getState(){
  let best=0;[2,0,1,3].forEach(i=>{if(scores[i]>scores[best])best=i});
  return {idx:best,scores};
 }
-function buildCopy(r){return `МОЙ ПОДАРОК ОТ ИРИНЫ ДУДКИНОЙ\n\nМоя текущая точка: ${r.state.title}\n${r.state.desc}\n\nМой числовой КОД Равновесия: К — ${r.code.k}; О — ${r.code.o}; Д — ${r.code.d}.\nК — Контакт с собой; О — Осознание реакции; Д — Действие для изменения состояния.\n\nМой вопрос на сегодня: ${r.state.gift}\n\nХочу узнать, как расшифровать и активировать КОД на интенсиве «НОВАЯ Я. КАЙФУЮ!», 15–17 декабря, 18:00 МСК.`}
+function buildCopy(r){return `МОЙ ПОДАРОК ОТ ИРИНЫ ДУДКИНОЙ\n\nМоя текущая точка: ${r.state.title}\n${r.state.desc}\n\nМой числовой КОД Равновесия: К — ${r.code.k}; О — ${r.code.o}; Д — ${r.code.d}.\nК — Контакт с собой; О — Осознание реакции; Д — Действие для изменения состояния.\n\nМой вопрос на сегодня: ${r.state.gift}`}
 function showResult(date){
  const dominant=getState(),state=STATES[dominant.idx],code=calcCode(date);lastResult={state,code,date};
  setProgress(100,"Твой результат готов","Подарок открыт");
- stage.innerHTML=`<div class="kicker" style="color:var(--gold)">Поздравляю! Твой подарок готов</div><h2>Вот твоя точка сейчас</h2><div class="result-head"><div class="eyebrow">По твоим ответам</div><h3>${esc(state.title)}</h3><p>${esc(state.desc)}</p><p><b>Первый маленький шаг:</b> ${esc(state.gift)}</p></div><div class="kod"><div class="kicker" style="color:var(--gold)">По дате рождения · символический расчёт</div><h3>Твой КОД Равновесия</h3><div class="numrow"><div class="num"><strong>${code.k}</strong><small>К · Контакт<br>с собой</small></div><div class="num"><strong>${code.o}</strong><small>О · Осознание<br>реакции</small></div><div class="num"><strong>${code.d}</strong><small>Д · Действие<br>для изменения состояния</small></div></div><p class="muted" style="margin:18px 0 0">Твои три числа — первая подсказка. Их смысл, связь с привычными реакциями и практику активации разберём на интенсиве с Ириной.</p></div><div class="actions"><button type="button" class="primary" id="copyResult">Скопировать мой результат</button><button type="button" class="secondary" id="restart">Пройти снова</button></div><p class="tiny" id="copyFeedback"></p><div class="next"><div class="kicker">Три вечера для себя</div><h3>НОВАЯ Я. КАЙФУЮ!</h3><p><b>15 декабря</b> — практика работы с «Теневой стороной», осознавание и принятие.<br><b>16 декабря</b> — энергетическое очищение и практика наполнения «Видение».<br><b>17 декабря</b> — расшифровка личного КОДа и большая практика активации с Ириной.</p><p><b>15–17 декабря · 18:00 МСК · 3 000 ₽ за все встречи.</b></p><div class="actions"><a class="primary" href="https://t.me/IrinaDudkina" target="_blank" rel="noopener">Написать Ирине «КАЙФ»</a><a class="secondary" href="../index.html">Подробнее об интенсиве</a></div><p style="font-size:12px;margin-bottom:0">Скопируй результат и отправь его Ирине самостоятельно, если хочешь обсудить свой КОД.</p></div>`;
+ stage.innerHTML=`<div class="kicker" style="color:var(--gold)">Поздравляю! Твой подарок готов</div><h2>Вот твоя точка сейчас</h2><div class="result-head"><div class="eyebrow">По твоим ответам</div><h3>${esc(state.title)}</h3><p>${esc(state.desc)}</p><p><b>Первый маленький шаг:</b> ${esc(state.gift)}</p></div><div class="kod"><div class="kicker" style="color:var(--gold)">По дате рождения · символический расчёт</div><h3>Твой КОД Равновесия</h3><div class="numrow"><div class="num"><strong>${code.k}</strong><small>К · Контакт<br>с собой</small></div><div class="num"><strong>${code.o}</strong><small>О · Осознание<br>реакции</small></div><div class="num"><strong>${code.d}</strong><small>Д · Действие<br>для изменения состояния</small></div></div><p class="muted" style="margin:18px 0 0">Твои три числа — первая подсказка. На личном разборе мы сможем подробнее исследовать их смысл, связь с твоими привычными реакциями и понять, что поможет тебе вернуться в равновесие.</p></div><div class="actions"><button type="button" class="primary" id="copyResult">Скопировать мой результат</button></div><p class="tiny" id="copyFeedback"></p><div class="next result-offers"><div class="actions review-action"><a class="primary" href="https://t.me/IrinaDudkina?text=%D0%98%D1%80%D0%B8%D0%BD%D0%B0%2C%20%D1%8F%20%D0%BF%D1%80%D0%BE%D1%88%D0%BB%D0%B0%20%D1%82%D0%B5%D1%81%D1%82%20%E2%80%9E%D0%A2%D1%8B%20%D0%B6%D0%B8%D0%B2%D1%91%D1%88%D1%8C%20%D0%B8%D0%BB%D0%B8%20%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B5%D1%88%D1%8C%D1%81%D1%8F%20%D1%81%20%D0%B6%D0%B8%D0%B7%D0%BD%D1%8C%D1%8E%3F%E2%80%9C%20%D0%B8%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BA%20%D1%82%D0%B5%D0%B1%D0%B5%20%D0%BD%D0%B0%20%D0%BB%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80." target="_blank" rel="noopener">На личный разбор к Ирине</a></div><div class="masterclass"><div class="kicker">Бесплатный открытый мастер-класс</div><h3>Как перестать справляться с жизнью и начать от неё кайфовать?</h3><p>Если ты устала быть сильной, ответственной, удобной, заботиться обо всех и откладывать собственные желания.</p><p><b>За одну встречу ты сможешь:</b></p><ul class="mk-benefits"><li><span aria-hidden="true">✨</span><span>Увидеть, какой привычный сценарий забирает твои силы и удовольствие от жизни.</span></li><li><span aria-hidden="true">✨</span><span>Понять, почему даже при большом количестве знаний о себе ты продолжаешь возвращаться к старым реакциям.</span></li><li><span aria-hidden="true">✨</span><span>Исследовать, как твоё состояние влияет на отношения, реализацию и повседневные решения.</span></li><li><span aria-hidden="true">✨</span><span>Пройти вместе со мной небольшую практику возвращения к себе.</span></li><li><span aria-hidden="true">✨</span><span>Узнать, с чего начать изменения в преддверии 2027 года.</span></li></ul><p>Подари себе один вечер, чтобы услышать себя и понять, какой жизни ты действительно хочешь.</p><p class="mk-free">Участие бесплатное.</p><div class="actions"><a class="primary" href="https://t.me/IrinaDudkina?text=%D0%98%D1%80%D0%B8%D0%BD%D0%B0%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BF%D1%80%D0%B8%D0%BD%D1%8F%D1%82%D1%8C%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B5%20%D0%B2%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE%D0%BC%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B5%20%E2%80%9E%D0%9A%D0%B0%D0%BA%20%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D1%82%D0%B0%D1%82%D1%8C%20%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D1%82%D1%8C%D1%81%D1%8F%20%D1%81%20%D0%B6%D0%B8%D0%B7%D0%BD%D1%8C%D1%8E%20%D0%B8%20%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%BE%D1%82%20%D0%BD%D0%B5%D1%91%20%D0%BA%D0%B0%D0%B9%D1%84%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%3F%E2%80%9C." target="_blank" rel="noopener">ХОЧУ НА МАСТЕР-КЛАСС</a></div></div></div><div class="actions"><button type="button" class="secondary" id="restart">Пройти тест снова</button></div>`;
  document.getElementById("restart").addEventListener("click",()=>{answers.fill(null);birthday="";lastResult=null;showIntro();moveTop()});
  document.getElementById("copyResult").addEventListener("click",async()=>{
   const text=buildCopy(lastResult),feedback=document.getElementById("copyFeedback");
