@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow">
+<link rel="canonical" href="https://kayf.irina-psiholog.ru/test/index.html">
 <meta name="theme-color" content="#161412">
 <title>Ты живёшь или справляешься с жизнью? — тест Ирины Дудкиной</title>
 
@@ -289,9 +290,13 @@ function formatBirthDate(value){
 function parseDate(str){
  const raw=String(str||"").replace(/\D/g,"");
  const m=/^(\d{2})(\d{2})(\d{4})$/.exec(raw);
- if(!m)return null;const day=+m[1],month=+m[2],year=+m[3];if(year<1900||year>2026)return null;
+ if(!m)return null;const day=+m[1],month=+m[2],year=+m[3];if(year<1900)return null;
  const dt=new Date(Date.UTC(year,month-1,day));if(dt.getUTCFullYear()!==year||dt.getUTCMonth()+1!==month||dt.getUTCDate()!==day)return null;
  return {day,month,year};
+}
+function isFutureDate(date){
+ const now=new Date();
+ return Date.UTC(date.year,date.month-1,date.day)>Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
 }
 function reduce22(n){while(n>22){n=String(n).split("").reduce((s,x)=>s+Number(x),0)}return n}
 function calcCode(date){const a=reduce22(date.day),b=date.month,c=reduce22(String(date.year).split("").reduce((s,x)=>s+Number(x),0)),d=reduce22(a+b+c),e=reduce22(a+b+c+d);return {k:a,o:d,d:e,all:[a,b,c,d,e]}}
@@ -299,7 +304,7 @@ function showDOB(){
  setProgress(89,"Последний шаг","Твой личный КОД");
  stage.innerHTML=`<h2>Теперь узнаем твой КОД</h2><p class="lead">Ты уже ответила на вопросы. Осталась дата рождения — по ней рассчитываются три числа КОДа Равновесия.</p><label for="dobInput"><b>Твоя дата рождения</b></label><input id="dobInput" type="text" inputmode="numeric" autocomplete="bday" placeholder="ДД.ММ.ГГГГ" maxlength="10" enterkeyhint="done" aria-describedby="dobHelp" value="${esc(formatBirthDate(birthday))}"><p class="muted" id="dobHelp">Введи только 8 цифр — точки появятся сами. Например: <b>09091974 → 09.09.1974</b>. Дата остаётся в твоём браузере.</p><p class="error" id="dobError" aria-live="polite"></p><div class="actions"><button class="secondary" type="button" id="back">← Назад</button><button class="primary" type="button" id="finish">Получить мой подарок</button></div>`;
  document.getElementById("back").addEventListener("click",()=>{birthday=document.getElementById("dobInput").value;index=QUESTIONS.length-1;showQuestion();moveTop()});
- document.getElementById("finish").addEventListener("click",()=>{birthday=document.getElementById("dobInput").value.trim();let d=parseDate(birthday);if(!d){document.getElementById("dobError").textContent="Проверь дату: набери 8 цифр (день, месяц, год). Точки добавятся автоматически.";return}showResult(d);moveTop()});
+ document.getElementById("finish").addEventListener("click",()=>{birthday=document.getElementById("dobInput").value.trim();let d=parseDate(birthday);if(!d){document.getElementById("dobError").textContent="Проверь дату: набери 8 цифр (день, месяц, год). Точки добавятся автоматически.";return}if(isFutureDate(d)){document.getElementById("dobError").textContent="Дата рождения не может быть позже сегодняшнего дня.";return}showResult(d);moveTop()});
  const dobInput=document.getElementById("dobInput");
  const cursorAfterDigits=(formatted,n)=>{
    if(n<=0)return 0;
