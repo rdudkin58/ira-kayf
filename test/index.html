@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#161412">
+<title>В каком состоянии я сейчас живу? — тест Ирины Дудкиной</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0}
+.irina-quiz{--bk:#0A0A0A;--gr:#1A1A1A;--gold:#D4AF37;--iv:#F5E6C8;--cu:#B87333;--line:rgba(212,175,55,.3);--mu:rgba(245,230,200,.78);margin:0;min-height:100vh;background:var(--bk);font:15px/1.7 Manrope,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--iv);scroll-behavior:smooth}
+.irina-quiz *{box-sizing:border-box}
+.irina-quiz .wrap{width:min(950px,calc(100% - 36px));margin:auto}
+.irina-quiz header{background:var(--bk);border-bottom:1px solid var(--line);color:var(--iv);position:relative;overflow:hidden}
+.irina-quiz header:after{content:"";position:absolute;right:-190px;top:-170px;width:550px;height:550px;border-radius:50%;border:1px solid var(--gold);opacity:.45;box-shadow:0 0 0 55px rgba(212,175,55,.04),0 0 0 115px rgba(212,175,55,.03);pointer-events:none}
+.irina-quiz .brand{position:relative;z-index:1;padding:29px 0 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;letter-spacing:.055em;font-weight:800;color:var(--iv)}
+.irina-quiz .brand .mark{border:1px solid var(--gold);color:var(--gold);width:31px;height:31px;border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:20px}
+.irina-quiz .qhero{position:relative;z-index:1;padding:57px 0 84px}
+.irina-quiz .kicker{color:var(--gold);font-size:11px;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
+.irina-quiz h1,.irina-quiz h2,.irina-quiz h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin-top:0}
+.irina-quiz h1{font-size:clamp(45px,7.1vw,77px);max-width:850px;margin:13px 0 20px;letter-spacing:-.014em;color:var(--gold)}
+.irina-quiz .qhero p{max-width:660px;color:var(--iv);font-size:16px;margin:0 0 17px}
+.irina-quiz .qhero b{color:var(--gold)}
+.irina-quiz .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:23px}
+.irina-quiz .chips span{border:1px solid var(--gold);padding:7px 13px;border-radius:30px;font-size:12px;font-weight:700;color:var(--iv)}
+.irina-quiz .quiz-main{position:relative;z-index:2;margin-top:-36px;padding-bottom:60px}
+.irina-quiz .sheet{background:var(--gr);border:1px solid var(--line);border-radius:23px;box-shadow:0 17px 50px rgba(0,0,0,.6)}
+.irina-quiz .topbar{display:flex;align-items:center;justify-content:space-between;padding:23px 29px 12px;gap:15px}
+.irina-quiz .step{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:850;color:var(--gold);line-height:1.5}
+.irina-quiz .track{height:6px;background:var(--bk);border-radius:99px;overflow:hidden;margin:0 29px}
+.irina-quiz .bar{height:100%;background:var(--gold);width:0;transition:width .3s}
+.irina-quiz .stage{padding:30px 34px 36px}
+.irina-quiz h2{font-size:clamp(34px,5vw,49px);color:var(--gold);margin:0 0 14px}
+.irina-quiz .lead{font-size:16px;max-width:680px}
+.irina-quiz .lead b,.irina-quiz .stage p b{color:var(--cu)}
+.irina-quiz .muted{font-size:13px;color:var(--mu)}
+.irina-quiz .option-grid{display:grid;gap:12px;margin:29px 0}
+.irina-quiz .choice{width:100%;appearance:none;text-align:left;display:flex;gap:13px;align-items:flex-start;border:1.5px solid var(--line);background:var(--bk);min-height:65px;padding:16px 18px;border-radius:13px;font:600 14px/1.5 Manrope,system-ui,Arial,sans-serif;cursor:pointer;color:var(--iv);transition:.15s;touch-action:manipulation}
+.irina-quiz .choice:hover{border-color:var(--gold)}
+.irina-quiz .choice[aria-pressed="true"]{background:rgba(212,175,55,.14);border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.irina-quiz .choice b{font-size:13px;flex-shrink:0;display:grid;place-items:center;border:1px solid var(--gold);width:25px;height:25px;border-radius:50%;color:var(--gold)}
+.irina-quiz .actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.irina-quiz button.primary,.irina-quiz button.secondary,.irina-quiz a.primary{font:800 14px Manrope,system-ui,Arial,sans-serif;padding:14px 24px;border-radius:50px;cursor:pointer;border:1px solid var(--gold);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.irina-quiz button.primary,.irina-quiz a.primary{background:var(--gold);color:var(--bk)}
+.irina-quiz button.primary:hover,.irina-quiz a.primary:hover{background:var(--iv);border-color:var(--iv)}
+.irina-quiz button.primary:disabled{opacity:.4;cursor:not-allowed}
+.irina-quiz button.secondary{color:var(--iv);background:transparent}
+.irina-quiz button.secondary:hover{background:rgba(212,175,55,.14)}
+.irina-quiz input[type=text]{display:block;border:1px solid var(--line);background:var(--bk);color:var(--iv);border-radius:12px;padding:17px 18px;font:600 18px Manrope,sans-serif;width:min(370px,100%);margin:20px 0 8px;outline:none}
+.irina-quiz input[type=text]:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.2)}
+.irina-quiz .error{font-size:13px;color:var(--cu);font-weight:700;min-height:1.5em}
+.irina-quiz .result-head{background:var(--bk);border:1px solid var(--line);border-radius:17px;padding:20px 22px;margin:23px 0}
+.irina-quiz .result-head .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:900;color:var(--gold)}
+.irina-quiz .result-head h3{font-size:clamp(32px,5vw,43px);color:var(--gold);margin:6px 0 9px}
+.irina-quiz .result-head p{margin:8px 0}
+.irina-quiz .kod{border:1px solid var(--gold);background:var(--bk);border-radius:17px;padding:23px;margin:22px 0}
+.irina-quiz .kod h3{font-size:34px;color:var(--gold);margin:0 0 16px}
+.irina-quiz .numrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.irina-quiz .num{border:1px solid var(--line);background:var(--gr);padding:16px 10px;border-radius:13px;text-align:center}
+.irina-quiz .num strong{display:block;font:600 51px/1 "Cormorant Garamond",Georgia,serif;color:var(--gold)}
+.irina-quiz .num small{font-size:11px;color:var(--mu);line-height:1.35;display:block;font-weight:700}
+.irina-quiz .next{border-radius:18px;background:var(--bk);border:1px solid var(--gold);color:var(--iv);padding:27px 25px;margin:29px 0}
+.irina-quiz .next h3{color:var(--gold);font-size:37px;margin:0 0 11px}
+.irina-quiz .next p{color:var(--iv)}
+.irina-quiz footer{border-top:1px solid var(--line);font-size:12px;color:var(--mu);text-align:center;padding:24px 0 40px}
+.irina-quiz footer a{color:var(--gold)}
+.irina-quiz .tiny{font-size:12px;color:var(--mu)}
+.irina-quiz noscript{display:block;background:var(--gr);border-radius:10px;padding:12px 15px;margin:9px;color:var(--iv)}
+.irina-quiz .hidden{display:none!important}
+@media (max-width:620px){
+.irina-quiz .qhero{padding:36px 0 68px}
+.irina-quiz .brand{padding-top:20px}
+.irina-quiz .qhero h1{font-size:clamp(38px,11vw,49px)}
+.irina-quiz .sheet{border-radius:15px}
+.irina-quiz .stage{padding:21px 17px 24px}
+.irina-quiz .topbar{padding:20px 19px 12px}
+.irina-quiz .track{margin:0 19px}
+.irina-quiz .numrow{gap:6px}
+.irina-quiz .num{padding:12px 4px}
+.irina-quiz .num strong{font-size:37px}
+.irina-quiz .num small{font-size:10px;line-height:1.22;overflow-wrap:anywhere}
+.irina-quiz .next{padding:20px 15px}
+.irina-quiz .choice{min-height:59px;padding:12px}
+.irina-quiz .actions{gap:9px}
+.irina-quiz .actions>button{flex:1;min-width:0;max-width:100%}}
+@media (prefers-reduced-motion:reduce){.irina-quiz *{scroll-behavior:auto!important;transition:none!important}}
+.irina-quiz{--bk:#161412;--gr:#221E1B;--iv:#F2EBE1;--cu:#C9A96E;--line:rgba(212,175,55,.3);--mu:rgba(242,235,225,.78)}
+.irina-quiz header{background:radial-gradient(ellipse at 50% 30%,#2A2420 0%,#161412 72%)}
+.irina-quiz h1,.irina-quiz h2,.irina-quiz h3{font-weight:400;letter-spacing:.05em}
+.irina-quiz h1{font-size:clamp(30px,5vw,50px);font-weight:300;letter-spacing:.12em;line-height:1.25}
+.irina-quiz h2{font-size:clamp(26px,3.2vw,34px);line-height:1.25}
+.irina-quiz .qhero{padding:72px 0 100px}
+.irina-quiz .stage{padding:40px 44px 48px}
+.irina-quiz .lead,.irina-quiz .qhero p{font-weight:300;line-height:1.7}
+.irina-quiz .option-grid{gap:16px;margin:36px 0}
+.irina-quiz button.primary,.irina-quiz a.primary{font-weight:500;font-size:16px;padding:16px 36px;background:linear-gradient(135deg,#D4AF37,#C9A96E);color:#161412;border-color:transparent;box-shadow:0 4px 20px rgba(212,175,55,.2)}
+.irina-quiz button.primary:hover,.irina-quiz a.primary:hover{filter:brightness(1.08);background:linear-gradient(135deg,#D4AF37,#C9A96E);border-color:transparent}
+.irina-quiz button.secondary{font-weight:500;font-size:16px;padding:16px 36px;color:var(--gold)}
+@media(max-width:620px){.irina-quiz .stage{padding:28px 20px 32px}.irina-quiz .qhero{padding:44px 0 80px}}
+
+.irina-quiz a.secondary{font:500 16px Manrope,system-ui,Arial,sans-serif;padding:16px 36px;border-radius:50px;border:1px solid var(--gold);color:var(--gold);background:transparent;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:8px;max-width:100%}
+.irina-quiz a.secondary:hover{background:rgba(212,175,55,.14)}
+</style>
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Ирина Дудкина">
+<meta property="og:url" content="https://kayf.irina-psiholog.ru/test/">
+<meta property="og:title" content="Тест Ирины Дудкиной — В каком состоянии я сейчас живу?">
+<meta property="og:description" content="Пройди короткий тест, узнай своё текущее состояние и получи свой Код Равновесия по дате рождения.">
+<meta property="og:image" content="https://kayf.irina-psiholog.ru/assets/og-test.jpg">
+<meta property="og:image:secure_url" content="https://kayf.irina-psiholog.ru/assets/og-test.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Обложка теста «В каком состоянии я сейчас живу?»">
+<meta name="description" content="Пройди короткий тест, узнай своё текущее состояние и получи свой Код Равновесия по дате рождения.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Тест Ирины Дудкиной — В каком состоянии я сейчас живу?">
+<meta name="twitter:description" content="Пройди короткий тест, узнай своё текущее состояние и получи свой Код Равновесия по дате рождения.">
+<meta name="twitter:image" content="https://kayf.irina-psiholog.ru/assets/og-test.jpg">
+<link rel="icon" href="../assets/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon.png">
+</head>
+<body>
+<div id="qz">
+<div class="irina-quiz" id="irina-quiz"><noscript>Если кнопки теста не работают, откройте страницу в Safari или Chrome по обычной ссылке сайта. Просмотр файлов в приложениях может отключать интерактивность.</noscript>
+<header><div class="wrap">
+<div class="brand"><span class="mark">И</span> ИРИНА ДУДКИНА <span style="opacity:.65">/</span> СОСТОЯНИЕ — ФУНДАМЕНТ</div>
+<div class="qhero"><div class="kicker">Твой предновогодний подарок</div>
+<h1>В каком состоянии<br>я сейчас живу?</h1>
+<p>Весь год была сильной, ответственной, нужной всем… А как насчёт тебя самой?</p>
+<p>Ответь на 8 вопросов, узнай свою <b>текущую точку</b> и получи <b>личный числовой КОД Равновесия</b> по дате рождения.</p>
+<div class="chips"><span>3 минуты</span><span>Бесплатно</span><span>Твоё состояние + КОД</span></div>
+</div></div></header>
+<div class="wrap quiz-main"><div class="sheet" id="testCard">
+<div class="topbar"><span class="step" id="stepLabel">Начинаем</span><span class="muted" id="stepRight">Подарок для тебя</span></div>
+<div aria-hidden="true" class="track"><div class="bar" id="progressBar"></div></div>
+<div aria-live="polite" class="stage" id="stage">
+<h2>Начнём?</h2><p class="lead">Выбирай ответы, которые <b>ближе тебе именно сейчас</b>. Не нужно отвечать «правильно» — здесь нет оценок.</p>
+<p>В конце я покажу твой ведущий режим по ответам, затем мы рассчитаем твой <b>КОД РАВНОВЕСИЯ</b> по дате рождения.</p>
+<div class="actions"><button class="primary" id="startBtn" type="button">Узнать своё состояние →</button></div>
+</div></div>
+<div style="height:25px"></div>
+<p class="tiny" style="max-width:790px;margin:auto">Результат о состоянии основан на твоих ответах и служит подсказкой для самонаблюдения, а не диагнозом. Числа по дате рождения относятся к символической нумерологической системе. Твои ответы и дата рождения обрабатываются только в этом браузере, автоматически никому не отправляются.</p>
+</div>
+<footer><div class="wrap">Ирина Дудкина · <a href="https://t.me/IrinaDudkina" rel="noopener" target="_blank">Связаться в Telegram</a> · Интенсив «НОВАЯ Я. КАЙФУЮ!» 15–17 декабря 2026</div></footer>
+</div>
+</div>
+<script>(function(){
+
+"use strict";
+const QUESTIONS = [{"q": "С каким ощущением чаще начинается твоё утро?", "a": ["Сразу прокручиваю всё, что нужно сделать", "Думаю, кому сегодня нужна моя помощь", "Просыпаюсь уже уставшей", "Стараюсь услышать себя до списка дел"]}, {"q": "Что чаще всего звучит у тебя внутри?", "a": ["«Если я не проконтролирую, всё развалится»", "«Лишь бы никого не расстроить»", "«У меня просто больше нет сил»", "«А что сейчас важно лично для меня?»"]}, {"q": "Появился свободный вечер. Первая реакция?", "a": ["Наконец успею закрыть незаконченные дела", "Подумаю, кому могу уделить внимание", "Хочется просто отключиться от всего", "Выбираю то, что принесёт мне радость"]}, {"q": "Когда тебе самой нужна помощь…", "a": ["Мне проще сделать всё самой", "Не хочу никого обременять", "Даже объяснять, что со мной, тяжело", "Стараюсь попросить о том, что действительно нужно"]}, {"q": "Что сейчас больше всего забирает энергию?", "a": ["Постоянная ответственность за результат", "Ожидания и желания других людей", "Ощущение, что я давно не восстановилась", "Когда снова забываю о своих границах"]}, {"q": "Что происходит, когда ты отдыхаешь?", "a": ["Даже отдых пытаюсь организовать «правильно»", "Думаю, всё ли хорошо у близких", "Не всегда чувствую, что отдых помогает", "Умею разрешать себе ничего не делать"]}, {"q": "Чего тебе особенно хочется в 2027 году?", "a": ["Снять с себя хотя бы часть обязанностей", "Научиться выбирать себя без чувства вины", "Снова почувствовать силы и интерес к жизни", "Сохранить свой ритм и больше кайфовать"]}, {"q": "Если планы неожиданно меняются, ты скорее…", "a": ["Пытаюсь быстро вернуть контроль", "Подстраиваюсь под остальных", "Чувствую, что сил разбираться уже нет", "Спрашиваю себя, какой вариант мне подходит"]}];
+const STATES = [{"title": "Режим «ВСЁ НА МНЕ»", "desc": "Ты часто становишься опорой для всех: планируешь, решаешь, контролируешь. В таком ритме бывает трудно услышать собственные желания, ведь внимание занято делами.", "gift": "Сегодня попробуй спросить себя: «Что из этого действительно должна делать именно я?»"}, {"title": "Режим «ДЛЯ ВСЕХ, КРОМЕ СЕБЯ»", "desc": "Похоже, тебе привычнее учитывать чужие ожидания, чем спрашивать о своих. Забота о близких — ценный выбор, но в твоей жизни тоже должно оставаться место тебе.", "gift": "Попробуй выбрать сегодня одно маленькое «хочу» — без объяснений и оправданий."}, {"title": "Режим «СИЛ ПОЧТИ НЕТ»", "desc": "Судя по ответам, сейчас тебе хочется тишины, передышки и пространства без требований. Это сигнал из твоих ответов о текущем самочувствии — не оценка тебя и не диагноз.", "gift": "Начни не с нового списка задач, а с вопроса: «Что прямо сегодня позволит мне немного выдохнуть?»"}, {"title": "Режим «ВОЗВРАЩАЮСЬ К СЕБЕ»", "desc": "Ты всё чаще замечаешь свои желания и выбираешь собственный ритм. Это хорошая точка, чтобы укрепить привычку слышать себя и не возвращаться автоматически к чужим «надо».", "gift": "Спроси себя: «Как я могу поддержать это состояние даже в загруженный день?»"}];
+const stage=document.getElementById("stage"), stepLabel=document.getElementById("stepLabel"),stepRight=document.getElementById("stepRight"),bar=document.getElementById("progressBar");
+let index=-1, answers=new Array(QUESTIONS.length).fill(null), birthday="",lastResult=null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function setProgress(n,label,right){bar.style.width=n+"%";stepLabel.textContent=label;stepRight.textContent=right||""}
+function moveTop(){document.getElementById("testCard").scrollIntoView({behavior:"smooth",block:"start"})}
+function showQuestion(){
+let q=QUESTIONS[index];setProgress(Math.round((index+1)/10*100),`Вопрос ${index+1} из ${QUESTIONS.length}`,"Слушай себя");
+stage.innerHTML=`<h2>${esc(q.q)}</h2><p class="muted">Выбери один вариант, который ближе тебе сейчас.</p><div class="option-grid" id="options">${q.a.map((a,i)=>`<button type="button" class="choice" data-i="${i}" aria-pressed="${answers[index]===i}"><b>${["А","Б","В","Г"][i]}</b><span>${esc(a)}</span></button>`).join("")}</div><div class="actions"><button type="button" class="secondary" id="back">← Назад</button><button type="button" class="primary" id="next" ${answers[index]===null?"disabled":""}>${index===QUESTIONS.length-1?"Узнать мой КОД →":"Дальше →"}</button></div>`;
+document.querySelectorAll("#irina-quiz .choice").forEach(el=>el.addEventListener("click",()=>{answers[index]=Number(el.dataset.i);showQuestion();}));
+document.getElementById("next").addEventListener("click",()=>{if(answers[index]===null)return;index++;index<QUESTIONS.length?showQuestion():showDOB();moveTop()});
+document.getElementById("back").addEventListener("click",()=>{if(index>0){index--;showQuestion()}else showIntro();moveTop()});
+}
+function showIntro(){index=-1;setProgress(0,"Начинаем","Подарок для тебя");stage.innerHTML=`<h2>Начнём?</h2><p class="lead">Выбирай ответы, которые <b>ближе тебе именно сейчас</b>. Не нужно отвечать «правильно» — здесь нет оценок.</p><p>В конце я покажу твой ведущий режим по ответам, затем мы рассчитаем твой <b>КОД РАВНОВЕСИЯ</b> по дате рождения.</p><div class="actions"><button class="primary" type="button" id="startBtn">Узнать своё состояние →</button></div>`;document.getElementById("startBtn").addEventListener("click",()=>{index=0;showQuestion();moveTop()})}
+// На iPhone цифровая клавиатура не показывает точку: женщина вводит 8 цифр,
+// а разделители ДД.ММ.ГГГГ появляются автоматически. Поддерживается и вставка даты.
+function formatBirthDate(value){
+ const raw=String(value||"").replace(/\D/g,"").slice(0,8);
+ if(raw.length<=2)return raw;
+ if(raw.length<=4)return raw.slice(0,2)+"."+raw.slice(2);
+ return raw.slice(0,2)+"."+raw.slice(2,4)+"."+raw.slice(4);
+}
+function parseDate(str){
+ const raw=String(str||"").replace(/\D/g,"");
+ const m=/^(\d{2})(\d{2})(\d{4})$/.exec(raw);
+ if(!m)return null;const day=+m[1],month=+m[2],year=+m[3];if(year<1900||year>2026)return null;
+ const dt=new Date(Date.UTC(year,month-1,day));if(dt.getUTCFullYear()!==year||dt.getUTCMonth()+1!==month||dt.getUTCDate()!==day)return null;
+ return {day,month,year};
+}
+function reduce22(n){while(n>22){n=String(n).split("").reduce((s,x)=>s+Number(x),0)}return n}
+function calcCode(date){const a=reduce22(date.day),b=date.month,c=reduce22(String(date.year).split("").reduce((s,x)=>s+Number(x),0)),d=reduce22(a+b+c),e=reduce22(a+b+c+d);return {k:a,o:d,d:e,all:[a,b,c,d,e]}}
+function showDOB(){
+ setProgress(89,"Последний шаг","Твой личный КОД");
+ stage.innerHTML=`<h2>Теперь узнаем твой КОД</h2><p class="lead">Ты уже ответила на вопросы. Осталась дата рождения — по ней рассчитываются три числа КОДа Равновесия.</p><label for="dobInput"><b>Твоя дата рождения</b></label><input id="dobInput" type="text" inputmode="numeric" autocomplete="bday" placeholder="ДД.ММ.ГГГГ" maxlength="10" enterkeyhint="done" aria-describedby="dobHelp" value="${esc(formatBirthDate(birthday))}"><p class="muted" id="dobHelp">Введи только 8 цифр — точки появятся сами. Например: <b>09091974 → 09.09.1974</b>. Дата остаётся в твоём браузере.</p><p class="error" id="dobError" aria-live="polite"></p><div class="actions"><button class="secondary" type="button" id="back">← Назад</button><button class="primary" type="button" id="finish">Получить мой подарок</button></div>`;
+ document.getElementById("back").addEventListener("click",()=>{birthday=document.getElementById("dobInput").value;index=QUESTIONS.length-1;showQuestion();moveTop()});
+ document.getElementById("finish").addEventListener("click",()=>{birthday=document.getElementById("dobInput").value.trim();let d=parseDate(birthday);if(!d){document.getElementById("dobError").textContent="Проверь дату: набери 8 цифр (день, месяц, год). Точки добавятся автоматически.";return}showResult(d);moveTop()});
+ const dobInput=document.getElementById("dobInput");
+ const cursorAfterDigits=(formatted,n)=>{
+   if(n<=0)return 0;
+   let seen=0;
+   for(let j=0;j<formatted.length;j++){
+      if(/\d/.test(formatted[j]))seen++;
+      if(seen>=n)return j+1;
+   }
+   return formatted.length;
+ };
+ // Сохраняем позицию курсора при автоматическом добавлении точек.
+ dobInput.addEventListener("input",()=>{
+   const before=dobInput.value;
+   const at=dobInput.selectionStart==null?before.length:dobInput.selectionStart;
+   const digitsBefore=before.slice(0,at).replace(/\D/g,"").length;
+   const formatted=formatBirthDate(before);
+   dobInput.value=formatted;
+   birthday=formatted;
+   const cursor=cursorAfterDigits(formatted,digitsBefore);
+   try{dobInput.setSelectionRange(cursor,cursor)}catch(e){}
+   document.getElementById("dobError").textContent="";
+ });
+ // Backspace/Delete около автоматически добавленной точки удаляет цифру,
+ // а не «застревает» на служебном разделителе.
+ dobInput.addEventListener("keydown",e=>{
+   if(e.key==="Enter"){e.preventDefault();document.getElementById("finish").click();return}
+   if(e.key!=="Backspace"&&e.key!=="Delete")return;
+   if(dobInput.selectionStart!==dobInput.selectionEnd)return;
+   const pos=dobInput.selectionStart,back=e.key==="Backspace";
+   if(pos==null)return;
+   const neighbour=back?pos-1:pos;
+   if(neighbour<0||neighbour>=dobInput.value.length||dobInput.value[neighbour]!==".")return;
+   e.preventDefault();
+   const numberBefore=dobInput.value.slice(0,neighbour).replace(/\D/g,"").length;
+   const remove=back?numberBefore-1:numberBefore;
+   const digits=dobInput.value.replace(/\D/g,"").split("");
+   if(remove>=0&&remove<digits.length)digits.splice(remove,1);
+   dobInput.value=formatBirthDate(digits.join(""));
+   birthday=dobInput.value;
+   const caret=cursorAfterDigits(dobInput.value,back?remove:numberBefore);
+   dobInput.setSelectionRange(caret,caret);
+   document.getElementById("dobError").textContent="";
+ });
+ // Автозаполнение даты и вставка с клавиатуры также приводятся к одному виду.
+ dobInput.addEventListener("change",()=>{
+   dobInput.value=formatBirthDate(dobInput.value);
+   birthday=dobInput.value;
+ });
+}
+function getState(){
+ const scores=[0,0,0,0];answers.forEach(a=>{if(Number.isInteger(a))scores[a]++});
+ let best=0;[2,0,1,3].forEach(i=>{if(scores[i]>scores[best])best=i});
+ return {idx:best,scores};
+}
+function buildCopy(r){return `МОЙ ПОДАРОК ОТ ИРИНЫ ДУДКИНОЙ\n\nМоя текущая точка: ${r.state.title}\n${r.state.desc}\n\nМой числовой КОД Равновесия: К — ${r.code.k}; О — ${r.code.o}; Д — ${r.code.d}.\nК — Контакт с собой; О — Осознание реакции; Д — Действие для изменения состояния.\n\nМой вопрос на сегодня: ${r.state.gift}\n\nХочу узнать, как расшифровать и активировать КОД на интенсиве «НОВАЯ Я. КАЙФУЮ!», 15–17 декабря, 18:00 МСК.`}
+function showResult(date){
+ const dominant=getState(),state=STATES[dominant.idx],code=calcCode(date);lastResult={state,code,date};
+ setProgress(100,"Твой результат готов","Подарок открыт");
+ stage.innerHTML=`<div class="kicker" style="color:var(--gold)">Поздравляю! Твой подарок готов</div><h2>Вот твоя точка сейчас</h2><div class="result-head"><div class="eyebrow">По твоим ответам</div><h3>${esc(state.title)}</h3><p>${esc(state.desc)}</p><p><b>Первый маленький шаг:</b> ${esc(state.gift)}</p></div><div class="kod"><div class="kicker" style="color:var(--gold)">По дате рождения · символический расчёт</div><h3>Твой КОД Равновесия</h3><div class="numrow"><div class="num"><strong>${code.k}</strong><small>К · Контакт<br>с собой</small></div><div class="num"><strong>${code.o}</strong><small>О · Осознание<br>реакции</small></div><div class="num"><strong>${code.d}</strong><small>Д · Действие<br>для изменения состояния</small></div></div><p class="muted" style="margin:18px 0 0">Твои три числа — первая подсказка. Их смысл, связь с привычными реакциями и практику активации разберём на интенсиве с Ириной.</p></div><div class="actions"><button type="button" class="primary" id="copyResult">Скопировать мой результат</button><button type="button" class="secondary" id="restart">Пройти снова</button></div><p class="tiny" id="copyFeedback"></p><div class="next"><div class="kicker">Три вечера для себя</div><h3>НОВАЯ Я. КАЙФУЮ!</h3><p><b>15 декабря</b> — практика работы с «Теневой стороной», осознавание и принятие.<br><b>16 декабря</b> — энергетическое очищение и практика наполнения «Видение».<br><b>17 декабря</b> — расшифровка личного КОДа и большая практика активации с Ириной.</p><p><b>15–17 декабря · 18:00 МСК · 3 000 ₽ за все встречи.</b></p><div class="actions"><a class="primary" href="https://t.me/IrinaDudkina" target="_blank" rel="noopener">Написать Ирине «КАЙФ»</a><a class="secondary" href="../index.html">Подробнее об интенсиве</a></div><p style="font-size:12px;margin-bottom:0">Скопируй результат и отправь его Ирине самостоятельно, если хочешь обсудить свой КОД.</p></div>`;
+ document.getElementById("restart").addEventListener("click",()=>{answers.fill(null);birthday="";lastResult=null;showIntro();moveTop()});
+ document.getElementById("copyResult").addEventListener("click",async()=>{
+  const text=buildCopy(lastResult),feedback=document.getElementById("copyFeedback");
+  try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text)}else{const ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.focus();ta.select();if(!document.execCommand("copy"))throw new Error("copy failed");ta.remove()}feedback.textContent="✓ Скопировано! Теперь можно отправить результат Ирине в Telegram."}
+  catch(e){const ta=document.createElement("textarea");ta.value=text;ta.style.width="100%";ta.style.minHeight="170px";feedback.after(ta);ta.select();feedback.textContent="Выдели текст в поле ниже и скопируй вручную.";document.getElementById("copyResult").disabled=true}
+ });
+}
+showIntro();
+
+})();</script>
+</body>
+</html>
