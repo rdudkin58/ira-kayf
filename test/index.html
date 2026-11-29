@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="index,follow">
 <meta name="theme-color" content="#161412">
 <title>Ты живёшь или справляешься с жизнью? — тест Ирины Дудкиной</title>
 
@@ -204,6 +204,10 @@ body{margin:0}
 @media(max-width:360px){.irina-quiz .wrap{width:calc(100% - 28px)}.irina-quiz .stage{padding:18px 12px 22px}.irina-quiz button.primary,.irina-quiz a.primary{font-size:12px;letter-spacing:.08em;padding:14px 12px}.irina-quiz .num small{font-size:10.5px}}
 @media(prefers-reduced-motion:reduce){.irina-quiz button.primary:hover,.irina-quiz a.primary:hover{transform:none}.irina-quiz button.primary:after,.irina-quiz a.primary:after{display:none}}
 
+
+/* Center the three result-screen action buttons. */
+.irina-quiz .actions:has(> #copyResult),
+.irina-quiz .result-offers .actions{justify-content:center}
 </style>
 
 <meta property="og:type" content="website">
